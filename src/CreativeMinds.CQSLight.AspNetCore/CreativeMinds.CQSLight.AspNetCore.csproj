@@ -1,0 +1,27 @@
+﻿<Project Sdk="Microsoft.NET.Sdk">
+
+	<PropertyGroup>
+		<TargetFramework>net9.0</TargetFramework>
+		<GeneratePackageOnBuild>true</GeneratePackageOnBuild>
+		<Version>1.1.0.0</Version>
+		<Authors>steentottrup</Authors>
+		<Company>CreativeMinds ApS</Company>
+		<Description>AspNetCore integration for CQSLight</Description>
+		<Copyright>Copyright 2025 (C) CreativeMinds ApS. All rights reserved.</Copyright>
+		<PackageLicenseUrl>https://www.creativeminds.dk/license</PackageLicenseUrl>
+		<PackageProjectUrl>https://github.com/CreativeMindsDK/cqslight</PackageProjectUrl>
+		<RepositoryUrl>https://github.com/CreativeMindsDK/cqslight</RepositoryUrl>
+		<RepositoryType>git</RepositoryType>
+		<Nullable>enable</Nullable>
+	</PropertyGroup>
+
+	<ItemGroup>
+	  <PackageReference Include="Microsoft.AspNetCore.Http" Version="2.3.15" />
+	  <PackageReference Include="Microsoft.AspNetCore.Http.Abstractions" Version="2.3.14" />
+	</ItemGroup>
+
+	<ItemGroup>
+	  <ProjectReference Include="..\CreativeMinds.CQSLight\CreativeMinds.CQSLight.csproj" />
+	</ItemGroup>
+
+</Project>
